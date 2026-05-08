@@ -1,0 +1,49 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom
+.buildlog
+.history
+.svn
+.idea
+.vscode
+*.iml
+
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+
+# Android
+.gradle/
+local.properties
+*.keystore
+*.jks
+*.properties
+flutter_bundle/
+!/android/key.properties
+
+# iOS
+.generated/
+Flutter/Flutter.podspec
+Flutter/App.framework
+Flutter/Flutter.framework
+Flutter/Generated.xcconfig
+Flutter/flutter_export_environment.sh
+ServiceDefinitions.json
+Pods/
+DerivedData/
+Runner.xcworkspace
+Runner.xcodeproj/project.xcworkspace
+Runner.xcodeproj/xcuserdata/
+Runner.xcodeproj/project.pbxproj
+
+# Secrets
+.env
